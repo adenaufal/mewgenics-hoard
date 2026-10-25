@@ -41,8 +41,11 @@ pnpm dev
 | --------- | ------------- |
 | `pnpm dev` | Start dev server |
 | `pnpm build` | Production build |
+| `pnpm preview` | Serve the production build |
 | `pnpm typecheck` | Run TypeScript type checking |
 | `pnpm test` | Run Vitest tests |
+| `pnpm test:watch` | Run Vitest in watch mode |
+| `pnpm test:ui` | Run Vitest with its browser UI |
 | `pnpm lint` | Run ESLint |
 
 ### Data scripts (run once during dev)
@@ -52,6 +55,8 @@ pnpm dev
 | `node scripts/split-dataset.mjs` | Re-split items + sets from mewcodex source |
 | `node scripts/copy-icons.mjs` | Copy item icon PNGs into `public/icons/` |
 | `node scripts/generate-hashes.mjs` | Generate perceptual hashes for icon matching |
+
+The generated files in `public/data/` and `public/icons/` are committed, so you only need these scripts to refresh the data. `split-dataset.mjs` and `copy-icons.mjs` read a local clone of mewcodex.github.io at `../archive/mewcodex.github.io/`, next to the repo folder.
 
 ## Project Structure
 
@@ -117,7 +122,7 @@ Item data comes from the community-run [Mewgenics Codex](https://github.com/mewc
 
 ## Deployment
 
-Static site on Cloudflare Pages. CI (GitHub Actions) only lints/typechecks/tests/builds — deployment is manual and done once:
+Static site on Cloudflare Pages. CI (GitHub Actions in `.github/workflows/ci.yml`, which does not run on GitLab) only lints/typechecks/tests/builds — deployment is manual and done once:
 
 ```bash
 pnpm build
