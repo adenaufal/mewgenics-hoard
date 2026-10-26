@@ -138,4 +138,4 @@ The Pages project name and build output are configured in `wrangler.toml`.
 
 ## License
 
-MIT
+The code is under the [MIT License](LICENSE). The game data and item icons (`public/data`, `public/icons`) come from the [Mewgenics Codex](https://mewcodex.github.io/) and belong to the game's creators; the MIT License does not cover them.
