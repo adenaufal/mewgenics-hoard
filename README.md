@@ -7,6 +7,8 @@ A community-built companion tool for [Mewgenics](https://store.steampowered.com/
 
 **Live:** <https://mewgenics-hoard.pages.dev>
 
+![The Sets tab: every item set with its bonus and the pieces you own](docs/screenshot.jpg)
+
 Not affiliated with or endorsed by the game's developers. All game data is sourced from the community-run [Mewgenics Codex](https://mewcodex.github.io/).
 
 ## Features
